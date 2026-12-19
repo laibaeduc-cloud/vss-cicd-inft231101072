@@ -5,7 +5,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(200)
         self.send_header("Content-type", "text/plain")
         self.end_headers()
-        self.wfile.write(b"CI/CD Pipeline Live - Verified by inft231101072\n")
+        self.wfile.write(b"CI/CD Pipeline Live v2 - Verified by inft231101072\n")
 
 if __name__ == "__main__":
     print("Starting server on port 8080...")
